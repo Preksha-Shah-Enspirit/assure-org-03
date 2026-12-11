@@ -1,0 +1,1 @@
+const name = process.argv[2] || "test"; console.log("hello " + name);
